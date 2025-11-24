@@ -20,3 +20,4 @@ vector_2 = emb_2.squeeze().detach().numpy()
 
 score = cosine_similarity([vector_1], [vector_2])[0][0]
 print("cosine similarity:", score)
+print('new_print')
